@@ -5,3 +5,4 @@
 ![lydia-left](https://user-images.githubusercontent.com/97990557/209996562-9a4aade0-2883-43e2-b38c-58916ce4bdc0.png)
 ![shank-left](https://user-images.githubusercontent.com/97990557/209996678-ee74a939-c6a3-4c8e-b791-13e5fda4ef4c.png)
 ![shank-right](https://user-images.githubusercontent.com/97990557/209996729-89d89fc1-2e07-4731-9895-8063f919ad94.png)
+![yerba-shoot](https://user-images.githubusercontent.com/97990557/209998064-e4d2cdaa-2f2b-4ea5-8867-37ac226962a2.png)
