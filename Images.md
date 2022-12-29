@@ -10,3 +10,5 @@
 ![champion-right](https://user-images.githubusercontent.com/97990557/210005678-afa98993-b045-4134-9c4e-34cb390b3813.png)
 ![champion-left](https://user-images.githubusercontent.com/97990557/210005713-6be27cfb-fb8f-4f60-9b19-28231e0f1145.png)
 ![yerba-ammo](https://user-images.githubusercontent.com/97990557/210006253-209cfbac-631a-42e2-baf5-d3f906160a9b.png)
+![mate-right-up](https://user-images.githubusercontent.com/97990557/210007849-6598cd2c-758a-474c-8785-c479ea2dc83b.png)
+![mate-left-up](https://user-images.githubusercontent.com/97990557/210007854-808a5224-398f-40a8-9ade-17f26bfdbc3f.png)
