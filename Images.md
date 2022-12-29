@@ -7,3 +7,5 @@
 ![champion-left-shank](https://user-images.githubusercontent.com/97990557/210005307-0e316a5c-13bb-4676-86c3-a877e50a0fa3.png)
 
 ![champion-right-shank](https://user-images.githubusercontent.com/97990557/210005644-678881bc-d23b-475a-9966-c2d1a59e1cbe.png)
+![champion-right](https://user-images.githubusercontent.com/97990557/210005678-afa98993-b045-4134-9c4e-34cb390b3813.png)
+![champion-left](https://user-images.githubusercontent.com/97990557/210005713-6be27cfb-fb8f-4f60-9b19-28231e0f1145.png)
