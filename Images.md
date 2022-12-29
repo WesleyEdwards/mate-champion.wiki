@@ -5,4 +5,5 @@
 ![lydia-left](https://user-images.githubusercontent.com/97990557/209996562-9a4aade0-2883-43e2-b38c-58916ce4bdc0.png)![yerba-shoot](https://user-images.githubusercontent.com/97990557/209998064-e4d2cdaa-2f2b-4ea5-8867-37ac226962a2.png)
 
 ![champion-left-shank](https://user-images.githubusercontent.com/97990557/210005307-0e316a5c-13bb-4676-86c3-a877e50a0fa3.png)
-file:///home/wesley/Downloads/champion-right-shank.png
+
+![champion-right-shank](https://user-images.githubusercontent.com/97990557/210005644-678881bc-d23b-475a-9966-c2d1a59e1cbe.png)
