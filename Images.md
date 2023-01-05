@@ -22,4 +22,4 @@
 
 ![bullet-hor](https://user-images.githubusercontent.com/97990557/210044411-c18b7c57-3883-46df-95a4-b9c21e8379ed.png)
 
-![package-mate](https://user-images.githubusercontent.com/97990557/210677079-5b56ddc9-d326-4fdc-82cf-95830bd328d0.png)
+![image](https://user-images.githubusercontent.com/97990557/210724055-8d8862af-16b0-442e-ba70-e89a389578cd.png)
